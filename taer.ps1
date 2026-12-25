@@ -4,11 +4,11 @@ param([string]$Command = 'help')
 try {
 if ($Command -eq 'help') {
     Write-Output @'
-  .\taer.ps1 play hybrid smoke --seeds 1 --name first --model models/risk-v1.taer
+  .\taer.ps1 play hybrid smoke --guard --seeds 1 --name first
   .\taer.ps1 play collect train --seeds 8 --levels 10 --name data
   .\taer.ps1 fit data --out candidate.pt
   .\taer.ps1 play base dev --seeds 5 --name original
-  .\taer.ps1 play hybrid dev --seeds 5 --name candidate --model candidate.pt
+  .\taer.ps1 play hybrid dev --guard --seeds 5 --name candidate --model candidate.pt
   .\taer.ps1 report original candidate --json results/dev.json
   .\taer.ps1 export --model candidate.pt --folder data --out models/candidate.taer
   .\taer.ps1 test
