@@ -1,0 +1,549 @@
+{
+  "all": {
+    "games": 64,
+    "seeds": 64,
+    "baseline": 56,
+    "hybrid": 57,
+    "gains": 2,
+    "losses": 1,
+    "delta_pp": 1.562,
+    "p_two_sided": 1.0,
+    "superior": false,
+    "hybrid_ci95": [
+      79.1,
+      94.6
+    ]
+  },
+  "levels": {
+    "10": {
+      "games": 64,
+      "seeds": 64,
+      "baseline": 56,
+      "hybrid": 57,
+      "gains": 2,
+      "losses": 1,
+      "delta_pp": 1.562,
+      "p_two_sided": 1.0,
+      "superior": false,
+      "hybrid_ci95": [
+        79.1,
+        94.6
+      ]
+    }
+  },
+  "guard": true,
+  "pairs": [
+    {
+      "seed": "07MLL2SEA8QZ",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "0AQ429ZCAY8D",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "0K2B63ACKBQ8",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "1CTA0WLLP5K3",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "1NL430GE6C0T",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "2TTYFSQ9PEQQ",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "3G5CJMEKBY12",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "3P75A594P821",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "4875BCPV0MU3",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "5D5TFWSHWZWD",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "loss",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "62ALDJ75WC13",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "65LP6J35Q5Z6",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "67ASTM0GBRJL",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 51,
+      "hybrid_floor": 51
+    },
+    {
+      "seed": "6HE5ZZTZ3MFS",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "7HRWG9MJYN8J",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "7XSG93LBEJAP",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "8CLMN0TKASHX",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "8TRJF648A5KV",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "AMVW44H01D8Q",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "AV3ZRP03AB11",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "B27PKS9J6V4Z",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "BMB6A36YH6V4",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "BUU4SDHACKH2",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "CEYDQDU7HN19",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "DGG78D734FVY",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "E2BSYGF5M29H",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "E4LZDBW0DVNV",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "F51THGMMBG6E",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "FEBSNF76H2LW",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "FKBLJQL7RJ9L",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "FUHV7BXY4SM0",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "GF2157C549N8",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "GPQZJHFCRQ9T",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "HAKM50UTMU7G",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "J6NREANN5P0X",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "JKV4MPN8F19D",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "JXSY2C0MWQV2",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "K3T1C5T0CDD4",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "LPTZR97E55KW",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "NXH7SK0197MA",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "PBZT7GKYYN6U",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "PKH2L7MWNYH6",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "PLT53V80A8QU",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 17,
+      "hybrid_floor": 17
+    },
+    {
+      "seed": "PZ39M4AHKHZH",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "QLHLGTPMM7SQ",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "SDC1SXZJCPSM",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "SKF33B633R97",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "SNMHSVJ4ZQET",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "T1LFMXA0L5HE",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "U3TEPCNMNVWJ",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "UW8D1GJWMPL1",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 21,
+      "hybrid_floor": 21
+    },
+    {
+      "seed": "V5J3R2F5Q7PA",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "V5VC02H853PT",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "V6B7FCNZDWQ3",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "VCX937MB1310",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "VFF0YF57VQD9",
+      "ascension": 10,
+      "base": "loss",
+      "hybrid": "loss",
+      "base_floor": 49,
+      "hybrid_floor": 48
+    },
+    {
+      "seed": "VHAEXBCPEYRJ",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "WVFAVMB357FT",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "XW6LVJBZN0ME",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "Y6WJYYLSHC6K",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "ZGBZ2715TX0C",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "ZGF8HPGBA3GF",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "ZHJF2E53PTVR",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    },
+    {
+      "seed": "ZTLTF4E4APHY",
+      "ascension": 10,
+      "base": "win",
+      "hybrid": "win",
+      "base_floor": 49,
+      "hybrid_floor": 49
+    }
+  ]
+}
